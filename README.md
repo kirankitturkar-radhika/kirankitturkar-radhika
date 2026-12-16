@@ -13,6 +13,8 @@ M.S. in Quantitative Finance at Northeastern University (Dec 2026). I build and 
 | [Option Pricing Models](https://github.com/kirankitturkar-radhika/option-pricing-models) | Binomial, Black-Scholes, Monte Carlo and Heston pricing, each validated against an independent method | Complete |
 | [Small-Cap Quality Factor](https://github.com/kirankitturkar-radhika/small-cap-quality-factor) | Audit and rebuild of a team quality-factor backtest vs IWM; first fix corrected t-statistics understated ~17.6× | Rebuild in progress |
 | Multi-Asset Tail Risk | Team project: Gaussian-copula Monte Carlo VaR/CVaR with out-of-sample backtesting (I wrote the literature review) | Complete |
+| [Credit Intensity Model (CIR)](https://github.com/kirankitturkar-radhika/credit-intensity-cir-model) | Mean-reverting default-intensity model fitted to credit spreads by exact maximum likelihood; beats the constant-hazard benchmark out of sample (83 vs 90 bps) and shows the benchmark understates economic capital ~2.5× on diversified books | Complete |
+| [Market Event Prediction](https://github.com/kirankitturkar-radhika/ml-market-event-prediction) | Tree models for next-day direction (no skill, reported as such) and large Brent moves (ROC-AUC ~0.78) with leakage-free validation | Complete |
 
 ## Tools
 
